@@ -75,6 +75,17 @@ export const publications = [];
 
 export const workingPapers = [
   {
+    title: "Conditional Polarization Guidance for Camouflaged Object Detection",
+    authors:
+      "Qifan Zhang, <strong>Hao Wang</strong>, Xiangrong Qin, Ruijie Li, Tianyuan Li, Chunliu Wang",
+    meta: "Manuscript",
+    image: "/images/cpgnet-demo.gif",
+    imageWidth: 940,
+    imageHeight: 817,
+    imageAlt:
+      "CPGNet: three examples showing RGB inputs, polarization cues, and predicted camouflage masks simultaneously.",
+  },
+  {
     title:
       "Progressive Pseudo-Label Optimization for Point-Supervised Change Detection",
     authors: "Hailong Ning, <strong>Hao Wang</strong>",
@@ -90,6 +101,7 @@ export const workingPapers = [
       },
     ],
   },
+
   {
     title:
       "Modality-Agnostic Prompt Learning for Multi-Modal Camouflaged Object Detection",

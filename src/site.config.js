@@ -6,13 +6,6 @@
 // is time to deploy.
 
 export const site = {
-  // ── First thing to change ───────────────────────────────────────────────
-  // A bar at the top of the page saying the content is placeholder. It is on
-  // for the template's own demo; turn it off once the page is about you.
-  demoNotice: false,
-  // Where the template lives, linked from that bar.
-  repo: "https://github.com/siruizou2005/academic-homepage",
-
   // ── Deployment ──────────────────────────────────────────────────────────
   // Absolute URL of the deployed site, no trailing slash. Used for canonical
   // links, social-card images, sitemap.xml and robots.txt.
@@ -101,7 +94,8 @@ export const site = {
 // is a real SEO cost, so the scheme is corrected here rather than left to be
 // noticed later. It applies only to the URL the workflow supplies, never to
 // the one written above.
-if (process.env.SITE_URL) site.url = process.env.SITE_URL.replace(/^http:/, "https:");
+if (process.env.SITE_URL)
+  site.url = process.env.SITE_URL.replace(/^http:/, "https:");
 if (process.env.BASE_PATH) site.base = process.env.BASE_PATH;
 
 // Absolute URL for a path, honouring `base`. Use for canonical and sitemap

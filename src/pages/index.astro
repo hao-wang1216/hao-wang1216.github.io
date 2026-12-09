@@ -5,8 +5,6 @@ import Section from "../components/Section.astro";
 import EntryList from "../components/EntryList.astro";
 import NewsList from "../components/NewsList.astro";
 import PubItem from "../components/PubItem.astro";
-import DemoNotice from "../components/DemoNotice.astro";
-import TemplateCta from "../components/TemplateCta.astro";
 import { site, absoluteUrl } from "../site.config.js";
 import {
   profile,
@@ -65,7 +63,6 @@ const jsonLd = {
 ---
 
 <Base title={title} path="/" jsonLd={jsonLd}>
-  {site.demoNotice && <DemoNotice repo={site.repo} />}
 
   {/* Full-bleed masthead: the rule spans the viewport while the name inside
       lines up with the content below. */}
@@ -166,7 +163,6 @@ const jsonLd = {
         )
       }
 
-      {site.demoNotice && <TemplateCta repo={site.repo} />}
 
       <footer>Last updated {lastUpdated}</footer>
     </main>
