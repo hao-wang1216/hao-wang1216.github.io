@@ -324,9 +324,6 @@ section hr {
   margin: 0;
   background: #fff;
 }
-.pub-image.is-animated {
-  height: auto;
-}
 .pub-meta {
   font-size: 17px;
   line-height: 1.35;
