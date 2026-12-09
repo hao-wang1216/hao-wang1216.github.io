@@ -78,12 +78,16 @@ export const workingPapers = [
     title: "Conditional Polarization Guidance for Camouflaged Object Detection",
     authors:
       "Qifan Zhang, <strong>Hao Wang</strong>, Xiangrong Qin, Ruijie Li, Tianyuan Li, Chunliu Wang",
-    meta: "Manuscript",
+    meta: "Preprint",
     image: "/images/cpgnet-demo.gif",
     imageWidth: 940,
     imageHeight: 817,
     imageAlt:
       "CPGNet: three examples showing RGB inputs, polarization cues, and predicted camouflage masks simultaneously.",
+    links: [
+      { label: "Paper", href: "https://arxiv.org/abs/2603.30008" },
+      { label: "Code", href: "https://github.com/latent-qifan/CPGNet" },
+    ],
   },
   {
     title:
