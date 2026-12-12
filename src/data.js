@@ -80,10 +80,10 @@ export const workingPapers = [
       "Qifan Zhang, <strong>Hao Wang</strong>, Xiangrong Qin, Ruijie Li, Tianyuan Li, Chunliu Wang",
     meta: "Preprint",
     image: "/images/cpgnet-demo.gif",
-    imageWidth: 940,
-    imageHeight: 817,
+    imageWidth: 1524,
+    imageHeight: 763,
     imageAlt:
-      "CPGNet: three examples showing RGB inputs, polarization cues, and predicted camouflage masks simultaneously.",
+      "CPGNet: five examples side by side, with RGB inputs on top, polarization cues in the middle, and animated predicted masks below.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2603.30008" },
       { label: "Code", href: "https://github.com/latent-qifan/CPGNet" },

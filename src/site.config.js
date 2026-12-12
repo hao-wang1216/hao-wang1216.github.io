@@ -77,10 +77,10 @@ export const site = {
   // ── Appearance ──────────────────────────────────────────────────────────
   theme: {
     // "system" follows the visitor's OS setting; "light" or "dark" pins it.
-    default: "system",
+    default: "light",
     // Show the light/dark toggle in the sidebar. With `toggle: false` and
     // `default: "system"` the page ships zero client-side theme JavaScript.
-    toggle: true,
+    toggle: false,
   },
 };
 
