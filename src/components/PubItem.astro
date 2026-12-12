@@ -15,8 +15,6 @@ const {
   meta,
   image,
   imageAlt = "",
-  imageWidth,
-  imageHeight,
   abstract,
   bibtex,
   links = [],
@@ -25,13 +23,13 @@ const {
 
 <div class:list={["pub", image && "has-image"]}>
   {
-    image && (typeof image === "string" ? (
+    image && (image.format === "gif" ? (
       <img
-        class="pub-image is-animated"
-        src={`${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`}
+        class="pub-image"
+        src={image.src}
         alt={imageAlt}
-        width={imageWidth}
-        height={imageHeight}
+        width={image.width}
+        height={image.height}
         loading="lazy"
       />
     ) : (

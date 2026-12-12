@@ -10,6 +10,7 @@ import hnuLogo from "./assets/logos/hnu.jpg";
 import prscdImage from "./assets/projects/prscd.png";
 import mapSamImage from "./assets/projects/map-sam.png";
 import unicodImage from "./assets/projects/unicod.png";
+import cpgnetImage from "./assets/projects/cpgnet-demo.gif";
 
 export const CV_URL = "";
 
@@ -79,9 +80,7 @@ export const workingPapers = [
     authors:
       "Qifan Zhang, <strong>Hao Wang</strong>, Xiangrong Qin, Ruijie Li, Tianyuan Li, Chunliu Wang",
     meta: "Preprint",
-    image: "/images/cpgnet-demo.gif",
-    imageWidth: 1524,
-    imageHeight: 763,
+    image: cpgnetImage,
     imageAlt:
       "CPGNet: five examples side by side, with RGB inputs on top, polarization cues in the middle, and animated predicted masks below.",
     links: [

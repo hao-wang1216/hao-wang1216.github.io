@@ -13,7 +13,7 @@
 | `src/layouts/`、`src/styles/` | 页面布局和样式 |
 | `src/assets/` | Astro 处理的头像、校徽、论文缩略图 |
 | `public/` | 原样复制到构建结果的静态文件 |
-| `public/images/cpgnet-demo.gif` | CPGNet 循环演示动图 |
+| `src/assets/projects/cpgnet-demo.gif` | CPGNet 循环演示动图 |
 | 根目录 `index.html`、`404.html`、`assets/` 等 | 已提交的静态发布文件，保留以兼容现有发布方式 |
 | `dist/` | `npm run build` 生成的完整网站，已被 Git 忽略 |
 | `.astro/`、`node_modules/` | 自动生成的缓存和本地依赖，已被 Git 忽略 |
