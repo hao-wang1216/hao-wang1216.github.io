@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,31 +27,12 @@
       name="twitter:description"
       content="Undergraduate student at Dalian Maritime University. Robotic visual perception, multimodal models, LLMs and AI agents."
     />
-    <script>
-      (function () {
-        const defaultTheme = "system";
-
-        let saved = null;
-        try {
-          saved = localStorage.getItem("theme");
-        } catch {
-          /* private mode: fall back to the default */
-        }
-        const wanted = saved || defaultTheme;
-        document.documentElement.dataset.theme =
-          wanted === "dark" ||
-          (wanted !== "light" &&
-            matchMedia("(prefers-color-scheme: dark)").matches)
-            ? "dark"
-            : "light";
-      })();
-    </script>
     <style>
       .page-narrow[data-astro-cid-ibpinaeu] {
         grid-template-columns: 1fr;
       }
     </style>
-    <link rel="stylesheet" href="/assets/Base.BqlQXOZs.css" />
+    <link rel="stylesheet" href="/assets/Base.Cs7noPv9.css" />
   </head>
   <body>
     <header class="site-header" data-astro-cid-ibpinaeu>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -63,26 +63,7 @@
         "sameAs": ["https://github.com/hao-wang1216?tab=repositories"]
       }
     </script>
-    <script>
-      (function () {
-        const defaultTheme = "system";
-
-        let saved = null;
-        try {
-          saved = localStorage.getItem("theme");
-        } catch {
-          /* private mode: fall back to the default */
-        }
-        const wanted = saved || defaultTheme;
-        document.documentElement.dataset.theme =
-          wanted === "dark" ||
-          (wanted !== "light" &&
-            matchMedia("(prefers-color-scheme: dark)").matches)
-            ? "dark"
-            : "light";
-      })();
-    </script>
-    <link rel="stylesheet" href="/assets/Base.BqlQXOZs.css" />
+    <link rel="stylesheet" href="/assets/Base.Cs7noPv9.css" />
   </head>
   <body>
     <header class="site-header">
@@ -117,61 +98,7 @@
             target="_blank"
             rel="noopener noreferrer"
             >GitHub</a
-          ><button type="button" class="theme-toggle" data-theme-toggle>
-            <span class="when-light"
-              ><svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path
-                  fill="currentColor"
-                  d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"
-                ></path></svg
-              >Dark mode</span
-            ><span class="when-dark"
-              ><svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
-                <g
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                >
-                  <path
-                    d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2"
-                  ></path>
-                  <path
-                    d="M5.4 5.4 7 7M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"
-                  ></path>
-                </g></svg
-              >Light mode</span
-            >
-          </button>
-          <script type="module">
-            var e = document.documentElement,
-              t = document.querySelector(`[data-theme-toggle]`),
-              n = matchMedia(`(prefers-color-scheme: dark)`);
-            (t?.addEventListener(`click`, () => {
-              let t = e.dataset.theme === `dark` ? `light` : `dark`;
-              e.dataset.theme = t;
-              try {
-                localStorage.setItem(`theme`, t);
-              } catch {}
-            }),
-              n.addEventListener(`change`, (t) => {
-                let n = null;
-                try {
-                  n = localStorage.getItem(`theme`);
-                } catch {}
-                n || (e.dataset.theme = t.matches ? `dark` : `light`);
-              }));
-          </script>
+          >
         </div>
       </aside>
       <script type="module">
@@ -306,9 +233,9 @@
               <img
                 class="pub-image is-animated"
                 src="/images/cpgnet-demo.gif"
-                alt="CPGNet: three examples showing RGB inputs, polarization cues, and predicted camouflage masks simultaneously."
-                width="940"
-                height="817"
+                alt="CPGNet: five examples side by side, with RGB inputs on top, polarization cues in the middle, and animated predicted masks below."
+                width="1524"
+                height="763"
                 loading="lazy"
               />
               <div class="pub-details">
