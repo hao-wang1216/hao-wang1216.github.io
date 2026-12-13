@@ -41,9 +41,9 @@ export const about = [
    My prospective co-advisors are
    <a href="https://robotics.hnu.edu.cn/info/1176/2967.htm" target="_blank" rel="noopener noreferrer">Prof. Shutao Li</a> and
    <a href="https://robotics.hnu.edu.cn/info/1176/2958.htm" target="_blank" rel="noopener noreferrer">Prof. Renwei Dian</a>.`,
-  `<strong>Computer Vision and Pattern Recognition:</strong> Object Detection, Tracking, Segmentation`,
-  `<strong>Multi-modal and Multi-media:</strong> Vision–Language, Vision–Thermal (Infrared), Vision–Depth, Vision–Polarization`,
-  `<strong>Large Foundation Models:</strong> Large Language Models, Vision Foundation Models`,
+  `My current research interests span computer vision, including object detection, segmentation, and tracking;
+   multimodal and multimedia learning, including vision–language, vision–depth, vision–thermal (infrared), and vision–polarization;
+   and foundation models, including large language models (LLMs) and vision foundation models.`,
 ];
 
 export const news = [
