@@ -41,9 +41,6 @@ export const about = [
    My prospective co-advisors are
    <a href="https://robotics.hnu.edu.cn/info/1176/2967.htm" target="_blank" rel="noopener noreferrer">Prof. Shutao Li</a> and
    <a href="https://robotics.hnu.edu.cn/info/1176/2958.htm" target="_blank" rel="noopener noreferrer">Prof. Renwei Dian</a>.`,
-  `My research interests center on robotic visual perception, including image segmentation and object detection,
-   with a focus on weakly supervised and unsupervised learning, as well as large multimodal models.
-   I am also exploring large language models (LLMs) and AI agents.`,
   `<strong>Computer Vision and Pattern Recognition:</strong> Object Detection, Tracking, Segmentation`,
   `<strong>Multi-modal and Multi-media:</strong> Vision–Language, Vision–Thermal (Infrared), Vision–Depth, Vision–Polarization`,
   `<strong>Large Foundation Models:</strong> Large Language Models, Vision Foundation Models`,
