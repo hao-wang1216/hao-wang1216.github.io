@@ -44,6 +44,9 @@ export const about = [
   `My research interests center on robotic visual perception, including image segmentation and object detection,
    with a focus on weakly supervised and unsupervised learning, as well as large multimodal models.
    I am also exploring large language models (LLMs) and AI agents.`,
+  `<strong>Computer Vision and Pattern Recognition:</strong> Object Detection, Tracking, Segmentation`,
+  `<strong>Multi-modal and Multi-media:</strong> Vision–Language, Vision–Thermal (Infrared), Vision–Depth, Vision–Polarization`,
+  `<strong>Large Foundation Models:</strong> Large Language Models, Vision Foundation Models`,
 ];
 
 export const news = [
@@ -149,4 +152,4 @@ export const academicService = ["AAAI (2027)", "ICASSP (2027)"];
 
 export const teaching = [];
 
-export const lastUpdated = "November 2026";
+export const lastUpdated = "December 2026";
